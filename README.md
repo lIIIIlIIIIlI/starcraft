@@ -1,0 +1,2 @@
+# starcraft
+all of starcraft
